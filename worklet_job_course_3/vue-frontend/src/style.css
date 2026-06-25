@@ -1,0 +1,189 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f7fa; color: #1a1a2e; }
+a { text-decoration: none; }
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  html,
+  body {
+    width: auto !important;
+    min-width: 0 !important;
+    background: #fff !important;
+    color: #111827 !important;
+    font-size: 11pt;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .navbar,
+  footer,
+  .search-box,
+  .filters-panel,
+  button,
+  .btn-primary,
+  .btn-reset,
+  .nav-actions,
+  .modal-overlay {
+    display: none !important;
+  }
+
+  .home-page {
+    background: #fff !important;
+  }
+
+  .hero {
+    min-height: 0 !important;
+    padding: 0 0 12mm !important;
+    display: block !important;
+    text-align: left !important;
+    background: none !important;
+    overflow: visible !important;
+    break-after: avoid;
+  }
+
+  .hero-overlay {
+    display: none !important;
+  }
+
+  .hero-content,
+  .hero-content *,
+  .section-heading,
+  .container,
+  .about-section {
+    position: static !important;
+    max-width: none !important;
+  }
+
+  .hero h1 {
+    color: #000033 !important;
+    font-size: 34pt !important;
+    line-height: 1.05 !important;
+    margin: 0 0 5mm !important;
+  }
+
+  .hero p {
+    color: #334155 !important;
+    font-size: 13pt !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  .about-section,
+  .container {
+    padding: 0 !important;
+    margin: 0 0 10mm !important;
+  }
+
+  .section-heading {
+    margin: 0 0 6mm !important;
+  }
+
+  .section-heading h2,
+  .section-title {
+    color: #000033 !important;
+    font-size: 20pt !important;
+    line-height: 1.15 !important;
+    margin: 0 0 4mm !important;
+  }
+
+  .section-heading p {
+    color: #334155 !important;
+    font-size: 11pt !important;
+    max-width: none !important;
+  }
+
+  .about-list {
+    display: block !important;
+  }
+
+  .about-card {
+    display: block !important;
+    min-height: 0 !important;
+    padding: 6mm !important;
+    margin: 0 0 5mm !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #fff !important;
+    break-inside: avoid;
+  }
+
+  .about-card img {
+    display: none !important;
+  }
+
+  .about-text {
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  .about-text h3 {
+    color: #1f4f82 !important;
+    font-size: 15pt !important;
+    line-height: 1.2 !important;
+    margin: 0 0 3mm !important;
+  }
+
+  .about-text p {
+    color: #334155 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.45 !important;
+    max-width: none !important;
+  }
+
+  .vacancy-card {
+    display: block !important;
+    padding: 5mm 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-top: 1px solid #cbd5e1 !important;
+    background: #fff !important;
+    cursor: default !important;
+    break-inside: avoid;
+  }
+
+  .card-left h3 {
+    font-size: 13pt !important;
+    color: #000033 !important;
+    margin: 0 0 2mm !important;
+  }
+
+  .meta,
+  .badges {
+    gap: 3mm !important;
+    margin-bottom: 2mm !important;
+  }
+
+  .meta span,
+  .badge,
+  .text-muted {
+    color: #475569 !important;
+    background: transparent !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    font-size: 9.5pt !important;
+  }
+
+  .card-right {
+    display: block !important;
+    margin-top: 2mm !important;
+  }
+
+  .salary {
+    color: #047857 !important;
+    font-size: 11pt !important;
+    margin-bottom: 1mm !important;
+  }
+}
